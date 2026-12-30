@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/HI03H02_L02_S02.html" }
+  ]
+}
